@@ -49,6 +49,4 @@
 
 [![Forever Stranded - 简体中文汉化 · 截图 8](./08-05-final.png)](./08-05-final.png)
 
-[![Forever Stranded - 简体中文汉化 · 截图 9](./09-06-jei.png)](./09-06-jei.png)
-
 [![Forever Stranded - 简体中文汉化 · 截图 10](./10-08-manual-cover.png)](./10-08-manual-cover.png)
